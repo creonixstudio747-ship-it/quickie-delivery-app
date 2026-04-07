@@ -134,7 +134,7 @@ export default function Register() {
   return (
     <div className="page-container fade-in">
       <div style={{ textAlign: 'center', marginTop: '20px', marginBottom: '20px' }}>
-        <h1 className="brand-title" style={{ fontSize: '2rem' }}>Quicki<span className="brand-title-e-cut">e</span></h1>
+        <h1 className="brand-title" style={{ fontSize: '2rem' }}>Quickie</h1>
         <div style={{ display: 'flex', justifyContent: 'center', gap: '10px', marginTop: '20px' }}>
           {[1, 2, 3].map(i => (
             <div key={i} style={{ width: '40px', height: '4px', borderRadius: '2px', backgroundColor: i <= step ? 'var(--accent-orange)' : 'var(--glass-bg-hover)', transition: 'all 0.3s ease' }} />

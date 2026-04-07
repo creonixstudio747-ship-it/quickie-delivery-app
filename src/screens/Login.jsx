@@ -84,7 +84,7 @@ export default function Login() {
   return (
     <div className="page-container fade-in">
       <div style={{ textAlign: 'center', marginTop: '40px', marginBottom: '30px' }}>
-        <h1 className="brand-title">Quicki<span className="brand-title-e-cut">e</span></h1>
+        <h1 className="brand-title">Quickie</h1>
         <p style={{ color: 'var(--text-secondary)', marginTop: '10px' }}>Anti-Gravity Propulsion Interface</p>
       </div>
 

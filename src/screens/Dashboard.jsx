@@ -10,12 +10,12 @@ export default function Dashboard() {
       
       {/* Header */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '20px' }}>
-        <h1 className="brand-title" style={{ fontSize: '1.8rem', margin: 0, lineHeight: 1 }}>Quicki<span className="brand-title-e-cut">e</span></h1>
-        <div style={{ padding: '8px', position: 'relative', cursor: 'pointer' }}>
+        <h1 className="brand-title" style={{ fontSize: '1.8rem', margin: 0, lineHeight: 1 }}>Quickie</h1>
+        <Link to="/notifications" style={{ padding: '8px', position: 'relative', cursor: 'pointer', display: 'block' }}>
           <Bell size={24} color="var(--text-secondary)" />
           {/* Notification Dot */}
           <div style={{ position: 'absolute', top: '8px', right: '8px', width: '8px', height: '8px', backgroundColor: 'var(--accent-orange)', borderRadius: '50%' }}></div>
-        </div>
+        </Link>
       </div>
 
       {/* Active Toggle Switch */}
@@ -207,10 +207,10 @@ export default function Dashboard() {
           <Home size={24} color="var(--accent-cyan)" style={{ filter: 'drop-shadow(0 0 5px rgba(0,242,255,0.5))' }} />
           <span style={{ fontSize: '0.65rem', color: 'var(--accent-cyan)', fontWeight: 'bold' }}>HOME</span>
         </div>
-        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', opacity: 0.5, cursor: 'pointer' }}>
+        <Link to="/orders" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', opacity: 0.5, cursor: 'pointer', textDecoration: 'none' }}>
           <GitBranch size={24} color="white" />
           <span style={{ fontSize: '0.65rem', color: 'white' }}>ORDERS</span>
-        </div>
+        </Link>
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px', opacity: 0.5, cursor: 'pointer' }}>
           <CreditCard size={24} color="white" />
           <span style={{ fontSize: '0.65rem', color: 'white' }}>CREDITS</span>
